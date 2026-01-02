@@ -2,3 +2,4 @@ feat: add user authentication middleware
 feat: add JWT token validation
 feat: add rate limiting configuration
 feat: add request validation schemas
+feat: add error handling middleware

@@ -6,3 +6,4 @@ feat: add error handling middleware
 feat: add logging service with Winston
 feat: add database connection pooling
 feat: add data caching layer
+feat: add API response formatter

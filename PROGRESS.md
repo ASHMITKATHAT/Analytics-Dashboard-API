@@ -7,3 +7,4 @@ feat: add logging service with Winston
 feat: add database connection pooling
 feat: add data caching layer
 feat: add API response formatter
+feat: add pagination helper

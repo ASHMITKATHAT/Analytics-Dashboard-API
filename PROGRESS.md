@@ -9,3 +9,4 @@ feat: add data caching layer
 feat: add API response formatter
 feat: add pagination helper
 feat: add CORS configuration
+feat: add input sanitization

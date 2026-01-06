@@ -12,3 +12,4 @@ feat: add CORS configuration
 feat: add input sanitization
 feat: add date parsing in queries
 feat: add data aggregation pipeline
+feat: add memory leak in processing

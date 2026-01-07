@@ -15,3 +15,4 @@ feat: add data aggregation pipeline
 feat: add memory leak in processing
 feat: add unit tests for auth middleware
 feat: add integration tests for API routes
+feat: add validation tests for schemas

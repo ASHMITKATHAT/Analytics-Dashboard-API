@@ -14,3 +14,4 @@ feat: add date parsing in queries
 feat: add data aggregation pipeline
 feat: add memory leak in processing
 feat: add unit tests for auth middleware
+feat: add integration tests for API routes

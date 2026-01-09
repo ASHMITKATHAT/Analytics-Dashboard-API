@@ -20,3 +20,4 @@ feat: add load testing scenarios
 feat: add end-to-end test suite
 feat: add API documentation with examples
 feat: add README with setup instructions
+feat: add contribution guidelines

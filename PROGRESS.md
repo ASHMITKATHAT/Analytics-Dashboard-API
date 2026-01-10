@@ -22,3 +22,4 @@ feat: add API documentation with examples
 feat: add README with setup instructions
 feat: add contribution guidelines
 feat: add architecture overview
+feat: add database query optimization

@@ -25,3 +25,4 @@ feat: add architecture overview
 feat: add database query optimization
 feat: add route handler restructuring
 feat: add error response format
+feat: add common utility extraction

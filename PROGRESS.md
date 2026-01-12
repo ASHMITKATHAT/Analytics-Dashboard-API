@@ -27,3 +27,4 @@ feat: add route handler restructuring
 feat: add error response format
 feat: add common utility extraction
 feat: add ES6+ syntax modernization
+feat: add dependency updates

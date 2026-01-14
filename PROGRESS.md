@@ -32,3 +32,4 @@ feat: add Docker configuration
 feat: add CI/CD pipeline setup
 feat: add environment configuration
 feat: add pre-commit hooks config
+feat: add Prettier code formatting

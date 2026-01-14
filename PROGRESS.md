@@ -33,3 +33,4 @@ feat: add CI/CD pipeline setup
 feat: add environment configuration
 feat: add pre-commit hooks config
 feat: add Prettier code formatting
+feat: add Redis caching layer

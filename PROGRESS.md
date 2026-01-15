@@ -35,3 +35,4 @@ feat: add pre-commit hooks config
 feat: add Prettier code formatting
 feat: add Redis caching layer
 feat: add MongoDB aggregation pipeline
+feat: add lazy loading patterns

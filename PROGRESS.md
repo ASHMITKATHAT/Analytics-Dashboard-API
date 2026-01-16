@@ -37,3 +37,4 @@ feat: add Redis caching layer
 feat: add MongoDB aggregation pipeline
 feat: add lazy loading patterns
 feat: add database index optimization
+feat: add request rate limiting

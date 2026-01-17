@@ -41,3 +41,4 @@ feat: add request rate limiting
 feat: add SQL injection prevention
 feat: add XSS protection headers
 feat: add Model schema definitions
+feat: add service layer architecture

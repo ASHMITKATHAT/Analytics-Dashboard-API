@@ -39,3 +39,4 @@ feat: add lazy loading patterns
 feat: add database index optimization
 feat: add request rate limiting
 feat: add SQL injection prevention
+feat: add XSS protection headers

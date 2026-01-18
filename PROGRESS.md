@@ -43,3 +43,4 @@ feat: add XSS protection headers
 feat: add Model schema definitions
 feat: add service layer architecture
 feat: add controller logic separation
+feat: add route protection middleware

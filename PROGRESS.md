@@ -45,3 +45,4 @@ feat: add service layer architecture
 feat: add controller logic separation
 feat: add route protection middleware
 feat: add health check monitoring
+feat: add Docker multi-stage build

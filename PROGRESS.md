@@ -47,3 +47,4 @@ feat: add route protection middleware
 feat: add health check monitoring
 feat: add Docker multi-stage build
 feat: add test coverage improvements
+feat: add error boundary handling

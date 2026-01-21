@@ -51,3 +51,4 @@ feat: add error boundary handling
 feat: add async await patterns
 feat: add type safety improvements
 feat: add import organization
+feat: add config file consolidation

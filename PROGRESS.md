@@ -50,3 +50,4 @@ feat: add test coverage improvements
 feat: add error boundary handling
 feat: add async await patterns
 feat: add type safety improvements
+feat: add import organization

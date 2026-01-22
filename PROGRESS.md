@@ -53,3 +53,4 @@ feat: add type safety improvements
 feat: add import organization
 feat: add config file consolidation
 feat: add environment variable validation
+feat: add npm script automation

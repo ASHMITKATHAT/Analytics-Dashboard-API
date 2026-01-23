@@ -56,3 +56,4 @@ feat: add environment variable validation
 feat: add npm script automation
 feat: add compiler option tuning
 feat: add MongoDB lean queries
+feat: add query projection optimization

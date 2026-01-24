@@ -58,3 +58,4 @@ feat: add compiler option tuning
 feat: add MongoDB lean queries
 feat: add query projection optimization
 feat: add connection retry logic
+feat: add connection event handling

@@ -61,3 +61,4 @@ feat: add connection retry logic
 feat: add connection event handling
 feat: add schema index definitions
 feat: add compound index strategies
+feat: add password hashing strength

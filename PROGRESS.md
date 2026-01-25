@@ -59,3 +59,4 @@ feat: add MongoDB lean queries
 feat: add query projection optimization
 feat: add connection retry logic
 feat: add connection event handling
+feat: add schema index definitions

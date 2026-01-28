@@ -66,3 +66,4 @@ feat: add JWT expiry configuration
 feat: add request body limits
 feat: add Helmet security headers
 feat: add Content Security Policy
+feat: add parameter pollution protection

@@ -68,3 +68,4 @@ feat: add Helmet security headers
 feat: add Content Security Policy
 feat: add parameter pollution protection
 feat: add user profile management
+feat: add password reset flow

@@ -69,3 +69,4 @@ feat: add Content Security Policy
 feat: add parameter pollution protection
 feat: add user profile management
 feat: add password reset flow
+feat: add metric CRUD operations

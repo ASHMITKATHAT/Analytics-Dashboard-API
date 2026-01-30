@@ -73,3 +73,4 @@ feat: add metric CRUD operations
 feat: add analytics dashboard views
 feat: add trend analysis endpoints
 feat: add category breakdown reports
+feat: add statistical aggregations

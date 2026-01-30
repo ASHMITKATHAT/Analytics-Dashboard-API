@@ -72,3 +72,4 @@ feat: add password reset flow
 feat: add metric CRUD operations
 feat: add analytics dashboard views
 feat: add trend analysis endpoints
+feat: add category breakdown reports

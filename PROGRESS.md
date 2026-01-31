@@ -75,3 +75,4 @@ feat: add trend analysis endpoints
 feat: add category breakdown reports
 feat: add statistical aggregations
 feat: add pagination middleware
+feat: add sort and filter capabilities

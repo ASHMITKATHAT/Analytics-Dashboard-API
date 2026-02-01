@@ -78,3 +78,4 @@ feat: add pagination middleware
 feat: add sort and filter capabilities
 feat: add empty result handling
 feat: add duplicate key error handling
+feat: add HTTP status code standards

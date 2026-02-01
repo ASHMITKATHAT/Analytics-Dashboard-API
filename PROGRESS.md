@@ -77,3 +77,4 @@ feat: add statistical aggregations
 feat: add pagination middleware
 feat: add sort and filter capabilities
 feat: add empty result handling
+feat: add duplicate key error handling

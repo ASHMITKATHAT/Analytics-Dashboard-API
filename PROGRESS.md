@@ -85,3 +85,4 @@ feat: add debug mode logging
 feat: add production readiness
 feat: add release preparation
 feat: add version bump
+feat: add code cleanup

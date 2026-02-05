@@ -87,3 +87,4 @@ feat: add release preparation
 feat: add version bump
 feat: add code cleanup
 feat: add legacy file removal
+feat: add dependency audit

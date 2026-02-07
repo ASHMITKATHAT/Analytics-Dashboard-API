@@ -92,3 +92,4 @@ feat: add security vulnerability patch
 feat: add cross-origin resource sharing
 feat: add preflight request handling
 feat: add token refresh mechanism
+feat: add role-based access control

@@ -94,3 +94,4 @@ feat: add preflight request handling
 feat: add token refresh mechanism
 feat: add role-based access control
 feat: add admin endpoint protection
+feat: add metric deletion safety

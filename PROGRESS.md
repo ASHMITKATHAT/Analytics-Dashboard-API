@@ -97,3 +97,4 @@ feat: add admin endpoint protection
 feat: add metric deletion safety
 feat: add concurrent request handling
 feat: add race condition prevention
+feat: add null safety checks

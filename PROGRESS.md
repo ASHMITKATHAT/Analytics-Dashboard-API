@@ -99,3 +99,4 @@ feat: add concurrent request handling
 feat: add race condition prevention
 feat: add null safety checks
 feat: add error message clarity
+feat: add stack trace sanitization

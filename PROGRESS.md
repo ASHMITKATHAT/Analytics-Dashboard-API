@@ -102,3 +102,4 @@ feat: add error message clarity
 feat: add stack trace sanitization
 feat: add Zod schema updates
 feat: add validation error formatting
+feat: add Mongoose model refactoring

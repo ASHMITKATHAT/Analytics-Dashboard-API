@@ -104,3 +104,4 @@ feat: add Zod schema updates
 feat: add validation error formatting
 feat: add Mongoose model refactoring
 feat: add Document type extension
+feat: add repository pattern adoption

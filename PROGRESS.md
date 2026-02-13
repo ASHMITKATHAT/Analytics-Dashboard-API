@@ -107,3 +107,4 @@ feat: add Document type extension
 feat: add repository pattern adoption
 feat: add service method extraction
 feat: add controller simplification
+feat: add route definition cleanup

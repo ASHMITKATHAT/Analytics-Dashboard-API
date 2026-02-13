@@ -108,3 +108,4 @@ feat: add repository pattern adoption
 feat: add service method extraction
 feat: add controller simplification
 feat: add route definition cleanup
+feat: add middleware ordering

@@ -110,3 +110,4 @@ feat: add controller simplification
 feat: add route definition cleanup
 feat: add middleware ordering
 feat: add app initialization flow
+feat: add async handler wrapper

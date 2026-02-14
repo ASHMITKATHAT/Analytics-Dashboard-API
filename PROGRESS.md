@@ -109,3 +109,4 @@ feat: add service method extraction
 feat: add controller simplification
 feat: add route definition cleanup
 feat: add middleware ordering
+feat: add app initialization flow

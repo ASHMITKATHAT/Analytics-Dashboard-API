@@ -114,3 +114,4 @@ feat: add async handler wrapper
 feat: add response envelope format
 feat: add timestamp standardization
 feat: add date format consistency
+feat: add numeric precision handling

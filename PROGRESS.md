@@ -117,3 +117,4 @@ feat: add date format consistency
 feat: add numeric precision handling
 feat: add edge case coverage
 feat: add boundary value testing
+feat: add negative scenario testing

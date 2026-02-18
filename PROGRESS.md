@@ -120,3 +120,4 @@ feat: add boundary value testing
 feat: add negative scenario testing
 feat: add performance benchmarking
 feat: add regression test suite
+feat: add smoke test automation

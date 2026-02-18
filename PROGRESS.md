@@ -119,3 +119,4 @@ feat: add edge case coverage
 feat: add boundary value testing
 feat: add negative scenario testing
 feat: add performance benchmarking
+feat: add regression test suite

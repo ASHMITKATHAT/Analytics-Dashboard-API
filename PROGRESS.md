@@ -125,3 +125,4 @@ feat: add acceptance criteria tests
 feat: add API contract verification
 feat: implement user authentication middleware
 feat: implement JWT token validation
+feat: implement rate limiting configuration

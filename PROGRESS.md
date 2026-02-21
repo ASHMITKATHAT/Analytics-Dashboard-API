@@ -128,3 +128,4 @@ feat: implement JWT token validation
 feat: implement rate limiting configuration
 feat: implement request validation schemas
 feat: implement error handling middleware
+feat: implement logging service with Winston

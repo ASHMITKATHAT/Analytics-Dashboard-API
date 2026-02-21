@@ -126,3 +126,4 @@ feat: add API contract verification
 feat: implement user authentication middleware
 feat: implement JWT token validation
 feat: implement rate limiting configuration
+feat: implement request validation schemas

@@ -127,3 +127,4 @@ feat: implement user authentication middleware
 feat: implement JWT token validation
 feat: implement rate limiting configuration
 feat: implement request validation schemas
+feat: implement error handling middleware

@@ -134,3 +134,4 @@ feat: implement data caching layer
 feat: implement API response formatter
 feat: implement pagination helper
 feat: implement CORS configuration
+feat: implement input sanitization

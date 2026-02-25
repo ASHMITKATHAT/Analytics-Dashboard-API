@@ -136,3 +136,4 @@ feat: implement pagination helper
 feat: implement CORS configuration
 feat: implement input sanitization
 feat: implement date parsing in queries
+feat: implement data aggregation pipeline

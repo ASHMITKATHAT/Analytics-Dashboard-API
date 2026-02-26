@@ -139,3 +139,4 @@ feat: implement date parsing in queries
 feat: implement data aggregation pipeline
 feat: implement memory leak in processing
 feat: implement unit tests for auth middleware
+feat: implement integration tests for API routes

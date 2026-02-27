@@ -143,3 +143,4 @@ feat: implement integration tests for API routes
 feat: implement validation tests for schemas
 feat: implement load testing scenarios
 feat: implement end-to-end test suite
+feat: implement API documentation with examples

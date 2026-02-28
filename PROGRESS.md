@@ -145,3 +145,4 @@ feat: implement load testing scenarios
 feat: implement end-to-end test suite
 feat: implement API documentation with examples
 feat: implement README with setup instructions
+feat: implement contribution guidelines

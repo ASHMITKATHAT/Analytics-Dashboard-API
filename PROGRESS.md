@@ -146,3 +146,4 @@ feat: implement end-to-end test suite
 feat: implement API documentation with examples
 feat: implement README with setup instructions
 feat: implement contribution guidelines
+feat: implement architecture overview

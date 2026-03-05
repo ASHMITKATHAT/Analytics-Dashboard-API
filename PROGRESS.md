@@ -157,3 +157,4 @@ feat: implement Docker configuration
 feat: implement CI/CD pipeline setup
 feat: implement environment configuration
 feat: implement pre-commit hooks config
+feat: implement Prettier code formatting

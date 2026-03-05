@@ -158,3 +158,4 @@ feat: implement CI/CD pipeline setup
 feat: implement environment configuration
 feat: implement pre-commit hooks config
 feat: implement Prettier code formatting
+feat: implement Redis caching layer

@@ -159,3 +159,4 @@ feat: implement environment configuration
 feat: implement pre-commit hooks config
 feat: implement Prettier code formatting
 feat: implement Redis caching layer
+feat: implement MongoDB aggregation pipeline

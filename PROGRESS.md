@@ -168,3 +168,4 @@ feat: implement XSS protection headers
 feat: implement Model schema definitions
 feat: implement service layer architecture
 feat: implement controller logic separation
+feat: implement route protection middleware

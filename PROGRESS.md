@@ -183,3 +183,4 @@ feat: implement compiler option tuning
 feat: implement MongoDB lean queries
 feat: implement query projection optimization
 feat: implement connection retry logic
+feat: implement connection event handling

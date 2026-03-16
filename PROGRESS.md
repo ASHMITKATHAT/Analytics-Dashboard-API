@@ -184,3 +184,4 @@ feat: implement MongoDB lean queries
 feat: implement query projection optimization
 feat: implement connection retry logic
 feat: implement connection event handling
+feat: implement schema index definitions

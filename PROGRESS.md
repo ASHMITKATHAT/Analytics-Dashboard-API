@@ -186,3 +186,4 @@ feat: implement connection retry logic
 feat: implement connection event handling
 feat: implement schema index definitions
 feat: implement compound index strategies
+feat: implement password hashing strength

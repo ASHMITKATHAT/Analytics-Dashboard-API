@@ -188,3 +188,4 @@ feat: implement schema index definitions
 feat: implement compound index strategies
 feat: implement password hashing strength
 feat: implement JWT expiry configuration
+feat: implement request body limits

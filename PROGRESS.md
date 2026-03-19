@@ -193,3 +193,4 @@ feat: implement Helmet security headers
 feat: implement Content Security Policy
 feat: implement parameter pollution protection
 feat: implement user profile management
+feat: implement password reset flow

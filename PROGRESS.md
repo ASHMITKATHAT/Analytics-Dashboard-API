@@ -192,3 +192,4 @@ feat: implement request body limits
 feat: implement Helmet security headers
 feat: implement Content Security Policy
 feat: implement parameter pollution protection
+feat: implement user profile management

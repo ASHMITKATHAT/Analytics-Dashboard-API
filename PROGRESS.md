@@ -195,3 +195,4 @@ feat: implement parameter pollution protection
 feat: implement user profile management
 feat: implement password reset flow
 feat: implement metric CRUD operations
+feat: implement analytics dashboard views

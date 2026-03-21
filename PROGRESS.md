@@ -198,3 +198,4 @@ feat: implement metric CRUD operations
 feat: implement analytics dashboard views
 feat: implement trend analysis endpoints
 feat: implement category breakdown reports
+feat: implement statistical aggregations

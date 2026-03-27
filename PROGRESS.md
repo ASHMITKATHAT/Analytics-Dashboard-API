@@ -212,3 +212,4 @@ feat: implement release preparation
 feat: implement version bump
 feat: implement code cleanup
 feat: implement legacy file removal
+feat: implement dependency audit

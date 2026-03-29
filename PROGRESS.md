@@ -218,3 +218,4 @@ feat: implement cross-origin resource sharing
 feat: implement preflight request handling
 feat: implement token refresh mechanism
 feat: implement role-based access control
+feat: implement admin endpoint protection

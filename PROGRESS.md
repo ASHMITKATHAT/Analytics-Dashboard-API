@@ -219,3 +219,4 @@ feat: implement preflight request handling
 feat: implement token refresh mechanism
 feat: implement role-based access control
 feat: implement admin endpoint protection
+feat: implement metric deletion safety

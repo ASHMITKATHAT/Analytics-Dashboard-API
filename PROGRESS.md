@@ -222,3 +222,4 @@ feat: implement admin endpoint protection
 feat: implement metric deletion safety
 feat: implement concurrent request handling
 feat: implement race condition prevention
+feat: implement null safety checks

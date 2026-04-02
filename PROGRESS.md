@@ -226,3 +226,4 @@ feat: implement null safety checks
 feat: implement error message clarity
 feat: implement stack trace sanitization
 feat: implement Zod schema updates
+feat: implement validation error formatting

@@ -230,3 +230,4 @@ feat: implement validation error formatting
 feat: implement Mongoose model refactoring
 feat: implement Document type extension
 feat: implement repository pattern adoption
+feat: implement service method extraction

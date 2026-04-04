@@ -233,3 +233,4 @@ feat: implement repository pattern adoption
 feat: implement service method extraction
 feat: implement controller simplification
 feat: implement route definition cleanup
+feat: implement middleware ordering

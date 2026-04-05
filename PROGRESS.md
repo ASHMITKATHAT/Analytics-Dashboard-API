@@ -235,3 +235,4 @@ feat: implement controller simplification
 feat: implement route definition cleanup
 feat: implement middleware ordering
 feat: implement app initialization flow
+feat: implement async handler wrapper

@@ -236,3 +236,4 @@ feat: implement route definition cleanup
 feat: implement middleware ordering
 feat: implement app initialization flow
 feat: implement async handler wrapper
+feat: implement response envelope format

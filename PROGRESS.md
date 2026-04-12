@@ -251,3 +251,4 @@ feat: implement API contract verification
 feat: update user authentication middleware
 feat: update JWT token validation
 feat: update rate limiting configuration
+feat: update request validation schemas

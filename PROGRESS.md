@@ -255,3 +255,4 @@ feat: update request validation schemas
 feat: update error handling middleware
 feat: update logging service with Winston
 feat: update database connection pooling
+feat: update data caching layer

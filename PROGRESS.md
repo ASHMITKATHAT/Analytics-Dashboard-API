@@ -257,3 +257,4 @@ feat: update logging service with Winston
 feat: update database connection pooling
 feat: update data caching layer
 feat: update API response formatter
+feat: update pagination helper

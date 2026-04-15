@@ -259,3 +259,4 @@ feat: update data caching layer
 feat: update API response formatter
 feat: update pagination helper
 feat: update CORS configuration
+feat: update input sanitization

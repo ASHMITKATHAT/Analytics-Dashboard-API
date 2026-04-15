@@ -260,3 +260,4 @@ feat: update API response formatter
 feat: update pagination helper
 feat: update CORS configuration
 feat: update input sanitization
+feat: update date parsing in queries

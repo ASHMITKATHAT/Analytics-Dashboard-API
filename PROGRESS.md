@@ -263,3 +263,4 @@ feat: update input sanitization
 feat: update date parsing in queries
 feat: update data aggregation pipeline
 feat: update memory leak in processing
+feat: update unit tests for auth middleware

@@ -264,3 +264,4 @@ feat: update date parsing in queries
 feat: update data aggregation pipeline
 feat: update memory leak in processing
 feat: update unit tests for auth middleware
+feat: update integration tests for API routes

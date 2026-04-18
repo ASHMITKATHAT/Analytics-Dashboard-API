@@ -268,3 +268,4 @@ feat: update integration tests for API routes
 feat: update validation tests for schemas
 feat: update load testing scenarios
 feat: update end-to-end test suite
+feat: update API documentation with examples

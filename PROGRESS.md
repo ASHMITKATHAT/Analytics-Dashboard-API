@@ -269,3 +269,4 @@ feat: update validation tests for schemas
 feat: update load testing scenarios
 feat: update end-to-end test suite
 feat: update API documentation with examples
+feat: update README with setup instructions

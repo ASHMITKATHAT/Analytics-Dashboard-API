@@ -272,3 +272,4 @@ feat: update API documentation with examples
 feat: update README with setup instructions
 feat: update contribution guidelines
 feat: update architecture overview
+feat: update database query optimization

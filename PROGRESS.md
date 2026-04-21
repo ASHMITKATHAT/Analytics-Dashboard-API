@@ -274,3 +274,4 @@ feat: update contribution guidelines
 feat: update architecture overview
 feat: update database query optimization
 feat: update route handler restructuring
+feat: update error response format

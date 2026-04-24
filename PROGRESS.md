@@ -282,3 +282,4 @@ feat: update Docker configuration
 feat: update CI/CD pipeline setup
 feat: update environment configuration
 feat: update pre-commit hooks config
+feat: update Prettier code formatting

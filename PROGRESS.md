@@ -283,3 +283,4 @@ feat: update CI/CD pipeline setup
 feat: update environment configuration
 feat: update pre-commit hooks config
 feat: update Prettier code formatting
+feat: update Redis caching layer

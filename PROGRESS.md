@@ -293,3 +293,4 @@ feat: update XSS protection headers
 feat: update Model schema definitions
 feat: update service layer architecture
 feat: update controller logic separation
+feat: update route protection middleware

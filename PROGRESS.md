@@ -295,3 +295,4 @@ feat: update service layer architecture
 feat: update controller logic separation
 feat: update route protection middleware
 feat: update health check monitoring
+feat: update Docker multi-stage build

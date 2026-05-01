@@ -300,3 +300,4 @@ feat: update test coverage improvements
 feat: update error boundary handling
 feat: update async await patterns
 feat: update type safety improvements
+feat: update import organization

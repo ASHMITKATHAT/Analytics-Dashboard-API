@@ -303,3 +303,4 @@ feat: update type safety improvements
 feat: update import organization
 feat: update config file consolidation
 feat: update environment variable validation
+feat: update npm script automation

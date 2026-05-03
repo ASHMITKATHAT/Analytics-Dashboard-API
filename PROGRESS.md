@@ -304,3 +304,4 @@ feat: update import organization
 feat: update config file consolidation
 feat: update environment variable validation
 feat: update npm script automation
+feat: update compiler option tuning

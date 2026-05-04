@@ -308,3 +308,4 @@ feat: update compiler option tuning
 feat: update MongoDB lean queries
 feat: update query projection optimization
 feat: update connection retry logic
+feat: update connection event handling

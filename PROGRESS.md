@@ -311,3 +311,4 @@ feat: update connection retry logic
 feat: update connection event handling
 feat: update schema index definitions
 feat: update compound index strategies
+feat: update password hashing strength

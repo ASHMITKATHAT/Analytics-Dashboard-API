@@ -312,3 +312,4 @@ feat: update connection event handling
 feat: update schema index definitions
 feat: update compound index strategies
 feat: update password hashing strength
+feat: update JWT expiry configuration

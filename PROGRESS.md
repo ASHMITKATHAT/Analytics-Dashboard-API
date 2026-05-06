@@ -313,3 +313,4 @@ feat: update schema index definitions
 feat: update compound index strategies
 feat: update password hashing strength
 feat: update JWT expiry configuration
+feat: update request body limits

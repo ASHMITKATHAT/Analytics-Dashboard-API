@@ -315,3 +315,4 @@ feat: update password hashing strength
 feat: update JWT expiry configuration
 feat: update request body limits
 feat: update Helmet security headers
+feat: update Content Security Policy

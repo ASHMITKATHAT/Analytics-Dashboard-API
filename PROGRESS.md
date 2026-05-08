@@ -317,3 +317,4 @@ feat: update request body limits
 feat: update Helmet security headers
 feat: update Content Security Policy
 feat: update parameter pollution protection
+feat: update user profile management

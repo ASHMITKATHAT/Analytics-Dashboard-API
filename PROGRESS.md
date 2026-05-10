@@ -322,3 +322,4 @@ feat: update password reset flow
 feat: update metric CRUD operations
 feat: update analytics dashboard views
 feat: update trend analysis endpoints
+feat: update category breakdown reports

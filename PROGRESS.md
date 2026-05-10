@@ -321,3 +321,4 @@ feat: update user profile management
 feat: update password reset flow
 feat: update metric CRUD operations
 feat: update analytics dashboard views
+feat: update trend analysis endpoints

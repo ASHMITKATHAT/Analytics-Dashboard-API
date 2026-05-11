@@ -324,3 +324,4 @@ feat: update analytics dashboard views
 feat: update trend analysis endpoints
 feat: update category breakdown reports
 feat: update statistical aggregations
+feat: update pagination middleware

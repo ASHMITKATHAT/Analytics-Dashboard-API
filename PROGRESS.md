@@ -325,3 +325,4 @@ feat: update trend analysis endpoints
 feat: update category breakdown reports
 feat: update statistical aggregations
 feat: update pagination middleware
+feat: update sort and filter capabilities

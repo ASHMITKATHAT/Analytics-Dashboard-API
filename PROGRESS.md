@@ -328,3 +328,4 @@ feat: update pagination middleware
 feat: update sort and filter capabilities
 feat: update empty result handling
 feat: update duplicate key error handling
+feat: update HTTP status code standards

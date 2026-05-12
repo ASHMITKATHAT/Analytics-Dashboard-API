@@ -326,3 +326,4 @@ feat: update category breakdown reports
 feat: update statistical aggregations
 feat: update pagination middleware
 feat: update sort and filter capabilities
+feat: update empty result handling

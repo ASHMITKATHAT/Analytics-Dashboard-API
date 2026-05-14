@@ -331,3 +331,4 @@ feat: update duplicate key error handling
 feat: update HTTP status code standards
 feat: update response time optimization
 feat: update startup sequence
+feat: update debug mode logging

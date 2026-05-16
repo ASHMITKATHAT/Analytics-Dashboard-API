@@ -336,3 +336,4 @@ feat: update production readiness
 feat: update release preparation
 feat: update version bump
 feat: update code cleanup
+feat: update legacy file removal

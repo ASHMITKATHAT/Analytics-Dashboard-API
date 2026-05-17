@@ -339,3 +339,4 @@ feat: update code cleanup
 feat: update legacy file removal
 feat: update dependency audit
 feat: update security vulnerability patch
+feat: update cross-origin resource sharing

@@ -343,3 +343,4 @@ feat: update cross-origin resource sharing
 feat: update preflight request handling
 feat: update token refresh mechanism
 feat: update role-based access control
+feat: update admin endpoint protection

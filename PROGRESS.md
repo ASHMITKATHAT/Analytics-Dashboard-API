@@ -342,3 +342,4 @@ feat: update security vulnerability patch
 feat: update cross-origin resource sharing
 feat: update preflight request handling
 feat: update token refresh mechanism
+feat: update role-based access control

@@ -344,3 +344,4 @@ feat: update preflight request handling
 feat: update token refresh mechanism
 feat: update role-based access control
 feat: update admin endpoint protection
+feat: update metric deletion safety

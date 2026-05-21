@@ -350,3 +350,4 @@ feat: update race condition prevention
 feat: update null safety checks
 feat: update error message clarity
 feat: update stack trace sanitization
+feat: update Zod schema updates

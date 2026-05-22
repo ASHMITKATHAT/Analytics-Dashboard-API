@@ -352,3 +352,4 @@ feat: update error message clarity
 feat: update stack trace sanitization
 feat: update Zod schema updates
 feat: update validation error formatting
+feat: update Mongoose model refactoring

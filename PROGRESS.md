@@ -353,3 +353,4 @@ feat: update stack trace sanitization
 feat: update Zod schema updates
 feat: update validation error formatting
 feat: update Mongoose model refactoring
+feat: update Document type extension

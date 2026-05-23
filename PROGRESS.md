@@ -354,3 +354,4 @@ feat: update Zod schema updates
 feat: update validation error formatting
 feat: update Mongoose model refactoring
 feat: update Document type extension
+feat: update repository pattern adoption

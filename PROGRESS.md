@@ -357,3 +357,4 @@ feat: update Document type extension
 feat: update repository pattern adoption
 feat: update service method extraction
 feat: update controller simplification
+feat: update route definition cleanup

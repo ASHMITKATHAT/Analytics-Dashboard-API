@@ -359,3 +359,4 @@ feat: update service method extraction
 feat: update controller simplification
 feat: update route definition cleanup
 feat: update middleware ordering
+feat: update app initialization flow

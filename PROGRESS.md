@@ -361,3 +361,4 @@ feat: update route definition cleanup
 feat: update middleware ordering
 feat: update app initialization flow
 feat: update async handler wrapper
+feat: update response envelope format

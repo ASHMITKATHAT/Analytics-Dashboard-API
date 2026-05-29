@@ -370,3 +370,4 @@ feat: update boundary value testing
 feat: update negative scenario testing
 feat: update performance benchmarking
 feat: update regression test suite
+feat: update smoke test automation

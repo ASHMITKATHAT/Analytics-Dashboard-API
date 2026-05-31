@@ -374,3 +374,4 @@ feat: update smoke test automation
 feat: update acceptance criteria tests
 feat: update API contract verification
 feat: improve user authentication middleware
+feat: improve JWT token validation

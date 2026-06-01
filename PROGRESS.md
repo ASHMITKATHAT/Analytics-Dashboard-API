@@ -378,3 +378,4 @@ feat: improve JWT token validation
 feat: improve rate limiting configuration
 feat: improve request validation schemas
 feat: improve error handling middleware
+feat: improve logging service with Winston

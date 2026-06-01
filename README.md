@@ -1,3 +1,3 @@
-# final_test
+# Portfolio Project Sandbox
 
-AI-scaffolded dynamic portfolio project.
+AI-scaffolded dynamic enterprise MVC backend. Built with Express, TypeScript, and MongoDB.

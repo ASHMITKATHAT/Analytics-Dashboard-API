@@ -380,3 +380,4 @@ feat: improve request validation schemas
 feat: improve error handling middleware
 feat: improve logging service with Winston
 feat: improve database connection pooling
+feat: improve data caching layer

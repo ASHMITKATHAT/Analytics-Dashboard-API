@@ -381,3 +381,4 @@ feat: improve error handling middleware
 feat: improve logging service with Winston
 feat: improve database connection pooling
 feat: improve data caching layer
+feat: improve API response formatter

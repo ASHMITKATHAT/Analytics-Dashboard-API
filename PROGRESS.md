@@ -385,3 +385,4 @@ feat: improve API response formatter
 feat: improve pagination helper
 feat: improve CORS configuration
 feat: improve input sanitization
+feat: improve date parsing in queries

@@ -386,3 +386,4 @@ feat: improve pagination helper
 feat: improve CORS configuration
 feat: improve input sanitization
 feat: improve date parsing in queries
+feat: improve data aggregation pipeline

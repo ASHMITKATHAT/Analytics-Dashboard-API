@@ -388,3 +388,4 @@ feat: improve input sanitization
 feat: improve date parsing in queries
 feat: improve data aggregation pipeline
 feat: improve memory leak in processing
+feat: improve unit tests for auth middleware

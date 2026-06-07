@@ -393,3 +393,4 @@ feat: improve integration tests for API routes
 feat: improve validation tests for schemas
 feat: improve load testing scenarios
 feat: improve end-to-end test suite
+feat: improve API documentation with examples

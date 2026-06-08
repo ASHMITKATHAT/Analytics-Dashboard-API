@@ -395,3 +395,4 @@ feat: improve load testing scenarios
 feat: improve end-to-end test suite
 feat: improve API documentation with examples
 feat: improve README with setup instructions
+feat: improve contribution guidelines

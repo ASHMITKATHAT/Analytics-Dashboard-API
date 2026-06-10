@@ -399,3 +399,4 @@ feat: improve contribution guidelines
 feat: improve architecture overview
 feat: improve database query optimization
 feat: improve route handler restructuring
+feat: improve error response format

@@ -405,3 +405,4 @@ feat: improve ES6+ syntax modernization
 feat: improve dependency updates
 feat: improve Docker configuration
 feat: improve CI/CD pipeline setup
+feat: improve environment configuration

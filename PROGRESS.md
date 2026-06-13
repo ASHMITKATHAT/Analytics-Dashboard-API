@@ -407,3 +407,4 @@ feat: improve Docker configuration
 feat: improve CI/CD pipeline setup
 feat: improve environment configuration
 feat: improve pre-commit hooks config
+feat: improve Prettier code formatting

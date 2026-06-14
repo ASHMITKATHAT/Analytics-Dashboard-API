@@ -409,3 +409,4 @@ feat: improve environment configuration
 feat: improve pre-commit hooks config
 feat: improve Prettier code formatting
 feat: improve Redis caching layer
+feat: improve MongoDB aggregation pipeline

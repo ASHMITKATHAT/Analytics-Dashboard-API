@@ -420,3 +420,4 @@ feat: improve service layer architecture
 feat: improve controller logic separation
 feat: improve route protection middleware
 feat: improve health check monitoring
+feat: improve Docker multi-stage build

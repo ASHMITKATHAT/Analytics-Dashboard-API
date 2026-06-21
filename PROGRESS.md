@@ -428,3 +428,4 @@ feat: improve type safety improvements
 feat: improve import organization
 feat: improve config file consolidation
 feat: improve environment variable validation
+feat: improve npm script automation

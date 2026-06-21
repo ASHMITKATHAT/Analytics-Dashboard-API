@@ -426,3 +426,4 @@ feat: improve error boundary handling
 feat: improve async await patterns
 feat: improve type safety improvements
 feat: improve import organization
+feat: improve config file consolidation

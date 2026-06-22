@@ -429,3 +429,4 @@ feat: improve import organization
 feat: improve config file consolidation
 feat: improve environment variable validation
 feat: improve npm script automation
+feat: improve compiler option tuning

@@ -432,3 +432,4 @@ feat: improve npm script automation
 feat: improve compiler option tuning
 feat: improve MongoDB lean queries
 feat: improve query projection optimization
+feat: improve connection retry logic

@@ -438,3 +438,4 @@ feat: improve schema index definitions
 feat: improve compound index strategies
 feat: improve password hashing strength
 feat: improve JWT expiry configuration
+feat: improve request body limits

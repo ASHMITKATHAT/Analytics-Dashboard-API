@@ -442,3 +442,4 @@ feat: improve request body limits
 feat: improve Helmet security headers
 feat: improve Content Security Policy
 feat: improve parameter pollution protection
+feat: improve user profile management

@@ -444,3 +444,4 @@ feat: improve Content Security Policy
 feat: improve parameter pollution protection
 feat: improve user profile management
 feat: improve password reset flow
+feat: improve metric CRUD operations

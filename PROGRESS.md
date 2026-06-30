@@ -449,3 +449,4 @@ feat: improve analytics dashboard views
 feat: improve trend analysis endpoints
 feat: improve category breakdown reports
 feat: improve statistical aggregations
+feat: improve pagination middleware
